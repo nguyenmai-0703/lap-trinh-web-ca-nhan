@@ -3,6 +3,8 @@ $hoTen = "Nguyễn Phương Mai";
 $maSinhVien = "225002012";
 $lop = "CNTTD2025A";
 
+$gioiThieuDuAn = "Trong quá trình học tập và thực hành, tôi đã tham gia xây dựng và phát triển nhiều dự án thuộc các mảng khác nhau như phát triển ứng dụng web, lập trình ứng dụng desktop kết nối cơ sở dữ liệu, thiết kế giao diện thương mại điện tử, lập trình hệ thống nhúng phần cứng và cài đặt cấu trúc dữ liệu - giải thuật. Dưới đây là tổng hợp các dự án tiêu biểu tôi đã thực hiện:";
+
 $duAn = [
     [
         "ten" => "Chủ đề 6: Hệ Thống Quản Lý Sự Kiện / Câu Lạc Bộ Sinh Viên (Dự án Lập trình Web)",
@@ -84,6 +86,14 @@ $duAn = [
             margin-top: 28px;
             margin-bottom: 14px;
         }
+        .intro-box {
+            background-color: #eff6ff;
+            border: 1px solid #bfdbfe;
+            border-radius: 6px;
+            padding: 14px 18px;
+            margin-bottom: 18px;
+            color: #1e3a8a;
+        }
         .card {
             background-color: #f8fafc;
             border-left: 4px solid #1d4ed8;
@@ -130,6 +140,10 @@ $duAn = [
     </div>
 
     <h2>2. Các dự án đã thực hiện</h2>
+    <div class="intro-box">
+        <p><strong>Giới thiệu tổng quan:</strong> <?= htmlspecialchars($gioiThieuDuAn) ?></p>
+    </div>
+
     <?php foreach ($duAn as $proj): ?>
         <div class="card">
             <h3><?= htmlspecialchars($proj["ten"]) ?></h3>
